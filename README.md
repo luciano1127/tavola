@@ -2,7 +2,7 @@
 
 Tavola is a phone-first web app for discovering Long Island restaurants and the deals they run: happy hours, burger nights, taco Tuesdays, brunch specials and more. It's built for someone who wants to go out to eat, doesn't know where, and wants a good deal.
 
-**Live site:** _add Vercel link here_
+**Live site:** https://tavola-li.vercel.app
 
 ## Features
 - **Discover feed:** scroll real Babylon and Lindenhurst restaurants with their top deal on each card
